@@ -224,7 +224,7 @@ data/UCAS_AISAD_TEXT-test1.csv
 
 ```bash
 python prediction.py \
-  --your-team-name YOUR_TEAM_NAME \
+  ---team-name TEAM_NAME \
   --data-path /data1/projects/TextGenAdvTrack-2025Spring/detection/data/UCAS_AISAD_TEXT-test1.csv \
   --model-path /data1/projects/TextGenAdvTrack-2025Spring/detection/model_outputs/xlm-roberta-mage \
   --result-path /data1/projects/TextGenAdvTrack-2025Spring/detection/results \
@@ -263,3 +263,4 @@ Data Volume,Time
 3. `text_prediction` 必须表示 human-written text 的概率。
 4. 最终提交文件命名为 `<team-name>.xlsx`。
 
+注：以上示例指令中的路径都是我服务器中的路径，不能在本地使用。
