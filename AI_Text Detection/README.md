@@ -263,26 +263,3 @@ Data Volume,Time
 3. `text_prediction` 必须表示 human-written text 的概率。
 4. 最终提交文件命名为 `<team-name>.xlsx`。
 
-## GitHub 上传注意事项
-
-代码可以上传到 GitHub，但不要上传数据集、模型权重、预测结果和缓存文件。
-
-不要上传：
-
-```text
-data/
-results/
-model_outputs/
-models/
-checkpoint-*/
-*.xlsx
-*.csv
-*.safetensors
-*.bin
-*.pt
-*.pth
-hf_cache/
-__pycache__/
-```
-
-如果需要分享训练好的模型权重，建议通过网盘、GitHub Release 或 Git LFS 单独提供。GitHub 仓库中主要保留代码、README 和依赖文件。

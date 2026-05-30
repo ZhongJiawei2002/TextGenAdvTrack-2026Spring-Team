@@ -39,7 +39,7 @@ Thumbs.db
 .vscode/
 .idea/
 # Adjacent copied course repo
-TextGenAdvTrack-2026Spring/
+/TextGenAdvTrack-2026Spring/
 
 reports/
 data_raw/
