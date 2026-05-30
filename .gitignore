@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local data, model outputs, predictions, and caches
+data/
+results/
+model_outputs/
+models/
+checkpoints/
+checkpoint-*/
+*.xlsx
+*.csv
+*.jsonl
+*.parquet
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Hugging Face / training logs
+.cache/
+hf_cache/
+runs/
+wandb/
+logs/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Adjacent copied course repo
+TextGenAdvTrack-2026Spring/
+
+reports/
+data_raw/
